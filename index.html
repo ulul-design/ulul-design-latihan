@@ -3,26 +3,48 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ulul Design — Jasa Website & Desain</title>
+<title>Ulul Design — Portofolio</title>
 <style>
   *{margin:0;box-sizing:border-box;font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
-  body{min-height:100vh;display:grid;place-items:center;background:#0b1220;color:#f5f7fa;padding:24px}
-  main{max-width:640px;text-align:center}
+  body{min-height:100vh;background:#0b1220;color:#f5f7fa;padding:48px 24px}
+  main{max-width:880px;margin:0 auto;text-align:center}
   .badge{display:inline-block;padding:6px 14px;border:1px solid #2b3a55;border-radius:999px;color:#9fb4d8;font-size:14px;margin-bottom:20px}
   h1{font-size:clamp(36px,7vw,56px);line-height:1.05;margin-bottom:16px}
   h1 span{color:#4da3ff}
   p{color:#c3cede;font-size:18px;line-height:1.6;margin-bottom:28px}
   a{display:inline-block;background:#25d366;color:#06281a;font-weight:700;padding:14px 28px;border-radius:999px;text-decoration:none}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:48px 0;text-align:left}
+  .card{background:#111c30;border:1px solid #223350;border-radius:16px;padding:24px}
+  .card .tag{color:#4da3ff;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+  .card h2{font-size:22px;margin:8px 0}
+  .card p{font-size:15px;margin:0}
   small{display:block;margin-top:28px;color:#7d8ea9}
 </style>
 </head>
 <body>
 <main>
   <span class="badge">Ulul Design</span>
-  <h1>Website usaha kamu, <span>jadi lebih meyakinkan.</span></h1>
-  <p>Jasa pembuatan website, desain poster, dan video promosi untuk UMKM. Cepat, rapi, dan siap dibagikan ke pelanggan.</p>
+  <h1>Halo, saya Ulul. <span>Saya bikin website & desain.</span></h1>
+  <p>Portofolio karya: website UMKM, poster, dan video promosi motion. Di bawah ini contoh-contohnya.</p>
   <a href="https://instagram.com/ulul.design">Lihat Instagram @ulul.design</a>
-  <small>Latihan deploy pertama — Ulul Design</small>
+  <section class="cards">
+    <div class="card">
+      <div class="tag">Website · Demo</div>
+      <h2>Kopi Senja</h2>
+      <p>Website kedai kopi dengan menu, keranjang pesanan, dan tombol WhatsApp.</p>
+    </div>
+    <div class="card">
+      <div class="tag">Website · Demo</div>
+      <h2>Rinjani Ride</h2>
+      <p>Website rental motor Lombok dengan armada, kalkulator sewa, dan form booking.</p>
+    </div>
+    <div class="card">
+      <div class="tag">Desain & Video</div>
+      <h2>Poster & Motion</h2>
+      <p>Poster feed Instagram dan video promosi motion untuk brand dan UMKM.</p>
+    </div>
+  </section>
+  <small>Portofolio Ulul Design</small>
 </main>
 </body>
 </html>
